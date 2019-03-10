@@ -1,1 +1,1 @@
-Welcome to the FNBase-Engine wiki!
+[[대문]] 문서로 이동 바랍니다.
